@@ -217,7 +217,7 @@ function TopicForm({ onSubmit, defaultValues, saving }) {
         <FileInput
           name="articles_csv"
           label="Articles CSV"
-          hint="A CSV file containing information related to topic Articles"
+          hint="One article per line: title, optional centrality (1-10), optional tags separated by semicolons (e.g. Agile frog,5,Amphibians;Europe)"
           control={control}
           currentFilename={defaultValues.articles_csv_filename}
           currentFilePath={defaultValues.articles_csv_url}
